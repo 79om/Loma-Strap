@@ -1,0 +1,4 @@
+/target
+*.exe
+/publish/source
+/publish/notes.txt
